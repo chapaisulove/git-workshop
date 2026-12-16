@@ -1,1 +1,2 @@
-A:this is first edit from main 
+A:this is first edit from main ]
+B:this is second edit from main 
